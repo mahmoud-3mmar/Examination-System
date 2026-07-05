@@ -1,0 +1,70 @@
+﻿/* =================================================== */
+/* DASHBOARD CSS - DASHBOARD-SPECIFIC STYLES ONLY     */
+/* Common styles moved to shared.css                  */
+/* =================================================== */
+
+/* ============ DASHBOARD-SPECIFIC OVERRIDES ============ */
+/* Dashboard uses a blue theme instead of purple */
+:root {
+    --dashboard-primary: #3b82f6;
+    --dashboard-secondary: #2563eb;
+}
+
+/* Override primary colors for dashboard */
+.dashboard-theme .btn-add,
+.dashboard-theme .nav-link.active {
+    background: linear-gradient(135deg, var(--dashboard-primary) 0%, var(--dashboard-secondary) 100%);
+}
+
+/* ============ DASHBOARD-SPECIFIC COMPONENTS ============ */
+.welcome-banner {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    border-radius: 20px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.welcome-title {
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-subtitle {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* ============ QUICK ACTIONS ============ */
+.quick-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.quick-action-card {
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 16px;
+    padding: 1.5rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.quick-action-card:hover {
+    background: rgba(59, 130, 246, 0.15);
+    transform: translateY(-4px);
+}
+
+.quick-action-icon {
+    font-size: 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.quick-action-label {
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+}

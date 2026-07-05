@@ -1,0 +1,281 @@
+﻿/* =========================================
+   INSTRUCTOR DASHBOARD - INSTRUCTOR-SPECIFIC STYLES
+   Common styles moved to shared.css
+   ========================================= */
+
+/* =========================================
+   1. DELETE MODAL STYLES (INSTRUCTOR-SPECIFIC)
+   ========================================= */
+.delete-modal-container {
+    background-color: #09090b !important;
+    border: 1px solid #27272a !important;
+    border-radius: 24px !important;
+    padding: 40px 32px !important;
+    width: 450px !important;
+    max-width: 90% !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.9) !important;
+    position: relative;
+}
+
+.delete-modal-container .icon-box {
+    margin-bottom: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.delete-modal-container .icon-box svg {
+    width: 56px;
+    height: 56px;
+    color: #fbbf24;
+    fill: rgba(251, 191, 36, 0.1);
+    stroke-width: 2px;
+}
+
+.delete-modal-container h2 {
+    color: #ffffff !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    margin: 0 0 16px 0 !important;
+    letter-spacing: 0.02em;
+}
+
+.delete-modal-container .confirm-text {
+    color: #a1a1aa !important;
+    font-size: 0.95rem !important;
+    margin: 0 0 8px 0 !important;
+    font-weight: 400;
+}
+
+.delete-modal-container .target-text {
+    color: #ef4444 !important;
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+    margin-bottom: 24px !important;
+    display: block;
+}
+
+.delete-modal-container .warning-details {
+    color: #71717a !important;
+    font-size: 0.8rem !important;
+    line-height: 1.5 !important;
+    margin-bottom: 32px !important;
+    padding: 0 10px;
+}
+
+.delete-modal-container .button-row {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    justify-content: center;
+}
+
+.delete-modal-container .btn-cancel {
+    background-color: #27272a !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 10px 24px !important;
+    border-radius: 8px !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.delete-modal-container .btn-cancel:hover {
+    background-color: #3f3f46 !important;
+}
+
+.delete-modal-container .btn-delete-red {
+    background-color: #dc2626 !important;
+    color: white !important;
+    border: none !important;
+    padding: 10px 24px !important;
+    border-radius: 8px !important;
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+    transition: background 0.2s;
+}
+
+.delete-modal-container .btn-delete-red:hover {
+    background-color: #b91c1c !important;
+}
+
+/* =========================================
+   2. INSTRUCTOR-SPECIFIC BUTTON STYLES
+   ========================================= */
+.ROWEDIT:hover {
+    transform: translateY(-3px);
+    width: 100%;
+}
+
+/* =========================================
+   3. DARK SELECT DROPDOWN (INSTRUCTOR-SPECIFIC)
+   ========================================= */
+.form-group select.form-input {
+    width: 100%;
+    padding: 16px 44px 16px 20px;
+    border-radius: 12px;
+    background: #2D2D2E;
+    border: 1px solid #3a3d4a;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 400;
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.form-group select.form-input:hover {
+    background: #32353f;
+    border-color: #4a4d5a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.form-group select.form-input:focus {
+    outline: none;
+    background: #32353f;
+    border-color: #5b7cfa;
+    box-shadow: 0 0 0 3px rgba(91, 124, 250, 0.3), 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.form-group select.form-input option[value=""] {
+    color: #9ca3af;
+}
+
+.form-group select.form-input option {
+    background-color: #2D2D2E;
+    color: #ffffff;
+    padding: 12px;
+    font-weight: 400;
+}
+
+.form-group select.form-input:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background: #1f2128;
+}
+
+/* Custom dropdown arrow */
+.form-group {
+    position: relative;
+}
+
+.form-group::after {
+    content: "▾";
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 14px;
+    color: #9ca3af;
+    pointer-events: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.form-group:hover::after {
+    color: #b8bcc8;
+}
+
+.form-group:has(select:focus)::after {
+    color: #5b7cfa;
+    transform: translateY(-50%) rotate(180deg);
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 10px;
+    color: #d1d5db;
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Firefox fixes */
+@-moz-document url-prefix() {
+    .form-group select.form-input {
+        background-color: #2D2D2E !important;
+        color: #ffffff !important;
+    }
+
+    .form-group select.form-input option {
+        background-color: #2D2D2E !important;
+        color: #ffffff !important;
+    }
+}
+
+/* Webkit scrollbar for select */
+.form-group select.form-input::-webkit-scrollbar {
+    width: 8px;
+}
+
+.form-group select.form-input::-webkit-scrollbar-track {
+    background: #1f2128;
+    border-radius: 4px;
+}
+
+.form-group select.form-input::-webkit-scrollbar-thumb {
+    background: #5b7cfa;
+    border-radius: 4px;
+}
+
+.form-group select.form-input::-webkit-scrollbar-thumb:hover {
+    background: #4a6be8;
+}
+
+/* =========================================
+   4. MODAL STEP ANIMATIONS (INSTRUCTOR-SPECIFIC)
+   ========================================= */
+.step-enter {
+    animation: stepEnter 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.step-exit {
+    animation: stepExit 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes stepEnter {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes stepExit {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    to {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+}
+
+/* =========================================
+   5. POINTER EVENTS OVERRIDES
+   ========================================= */
+.content-tab {
+    pointer-events: auto;
+}
+
+.content-tab.hidden {
+    display: none;
+    pointer-events: none;
+}
